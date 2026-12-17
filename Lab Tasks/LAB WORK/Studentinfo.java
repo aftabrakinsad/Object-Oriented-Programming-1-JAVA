@@ -59,7 +59,7 @@ public class Studentinfo
 	}
 	public static void main(String[] args) 
 	{
-			Studentinfo student = new Studentinfo("Rakin Sad Aftab","20-41991-1","CSE","4.00");
+			Studentinfo student = new Studentinfo("Rakin Sad Aftab","XX-XXXXX-X","CSE","4.00");
 
 			
 			student1.showstudentinfo();
