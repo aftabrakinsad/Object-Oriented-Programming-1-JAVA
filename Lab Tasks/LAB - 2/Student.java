@@ -185,7 +185,7 @@ public class Student {
 			
 		public static void main(String [] args)
 		{
-		Student student1=new Student("20-41991-1","Rakin Sad Aftab","CSE","Male","20-41991-1@student.aiub.edu",3.5f, 15, 3.6f, 133);
+		Student student1=new Student("XX-XXXXX-X","Rakin Sad Aftab","CSE","Male","XX-XXXXX-X@student.aiub.edu",3.5f, 15, 3.6f, 133);
 		Student student2=new Student("20-*****-1","X","CSE","Male","20-4****-1@student.aiub.edu",3.5f, 15, 3.6f, 133);
 		student1.ShowStudentInfo () ;
 		student2.ShowStudentInfo () ;

@@ -23,12 +23,12 @@
   
   <tr>
     <td><a href="https://www.github.com/aftabrakinsad">RAKIN SAD AFTAB</a></td>
-    <td>20-41991-1</td>
+    <td>XX-XXXXX-X</td>
   </tr>
   
   <tr>
     <td><a href="https://www.facebook.com/tanvir.tc11">TANVIR CHOWDHURY</a></td>
-    <td>20-42699-1</td>
+    <td>XX-XXXXX-X</td>
   </tr>
 </table>
 </P>
